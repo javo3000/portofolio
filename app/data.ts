@@ -14,6 +14,21 @@ export const portfolioData = {
     introduction: `I am an AI Researcher and Electrical Engineer passionate about Robotics, Computer Vision, and deploying Artificial Intelligence at the edge. I specialize in building intelligent autonomous systems that solve real-world problems, particularly in healthcare and agriculture for developing nations.
 
 My work spans from designing custom embedded systems to deploying AI models for OCR, plant disease detection, and autonomous vehicle safety. I believe in creating technology that is not just innovative but accessible and impactful.`,
+    // Add your own items here. Ensure files are in the 'public' folder.
+    // For videos, use type: "video" and src: "/my-video.mp4"
+    carouselMedia: [
+      { type: "image", src: "/f1-car.jpg", alt: "Indigenous F1 Car Build" },
+      { type: "video", src: "/demo1.mp4", title: "HAVVA IoT" },
+      { type: "video", src: "/demo2.mp4", title: "PCB Board Sizing" },
+      { type: "video", src: "/demo3.mp4", title: "Fuel Monitoring System" },
+      { type: "video", src: "/demo4.mp4", title: "F1-Car Build" },
+      { type: "video", src: "/demo5.mp4", title: "MedVi- Digitising Healthcare Records" },
+      { type: "image", src: "/project-media-1.jpg", alt: "Intruder Alert" },
+      { type: "image", src: "/project-media-2.png", alt: "Raspberry Compute Module" },
+      { type: "image", src: "/project-media-3.jpg", alt: "Havva IoT" },
+      { type: "image", src: "/project-media-4.jpg", alt: "Fuel Monitoring System" },
+      { type: "video", src: "https://www.loom.com/embed/6ad1835d8e3742fb9225f1152bfaa257", title: "N8N Workflow Integration" },
+    ],
   },
 
   education: {
@@ -61,11 +76,8 @@ My work spans from designing custom embedded systems to deploying AI models for 
 
   skills: {
     languagesAndTools: [
-      "Python (Advanced)",
+      "Python",
       "FastAPI",
-      "Node.js",
-      "C/C++ (Embedded)",
-      "VHDL",
     ],
     aiEcosystem: [
       "LangChain, LangGraph, MCP",
